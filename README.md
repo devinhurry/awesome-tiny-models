@@ -16,6 +16,12 @@ A curated list of **tiny AI models that run on-device** — small enough for pho
 |---|---|---|---|---|
 | [NeuTTS Mini 1](https://github.com/neuphonic/neutts) | ~81 MB (Q8_0 GGUF) | 9 (EN/FR/DE/ES/PT/IT/KO/ZH/JA) | Phones, laptops, servers — CPU only, no PyTorch | 37M backbone + 16.8M decoder, 24 kHz streaming audio, zero-shot voice cloning from a 3–10s reference clip. Ships GGUF + Apple CoreML. Weights on [Hugging Face](https://huggingface.co/neuphonic/neutts-mini-1). |
 
+## Image generation
+
+| Model | Size | Output | Runs on | Notes |
+|---|---|---|---|---|
+| [Neuron.ttf](https://github.com/M4cs/Neuron.ttf) | 12.5 MB | 192×128 images, ~300 ms | Anywhere with a compatible text renderer — no GPU, no dependencies | Text-conditioned latent diffusion compiled into a TrueType font file: a standard OpenType text engine runs the sampling steps and draws the image. Type a prompt, add a string of noise, change the font. Includes training code, compiler, no-script demos. [Live demo](https://glyphs.maxbridgland.com/neuron). |
+
 ## Contributing
 
 PRs welcome. One model per PR, with: link to code/weights, **actual download size**, languages/modalities, what hardware it realistically runs on, and license. No cloud-only APIs, no "tiny" 7B models.
