@@ -15,6 +15,7 @@ A curated list of **tiny AI models that run on-device** — small enough for pho
 | Model | Size | Languages | Runs on | Notes |
 |---|---|---|---|---|
 | [NeuTTS Mini 1](https://github.com/neuphonic/neutts) | ~81 MB (Q8_0 GGUF) | 9 (EN/FR/DE/ES/PT/IT/KO/ZH/JA) | Phones, laptops, servers — CPU only, no PyTorch | 37M backbone + 16.8M decoder, 24 kHz streaming audio, zero-shot voice cloning from a 3–10s reference clip. Ships GGUF + Apple CoreML. Weights on [Hugging Face](https://huggingface.co/neuphonic/neutts-mini-1). |
+| [lvdou-tts （绿豆 TTS)](https://github.com/di404/lvdou-tts) | 89 KB | Chinese (pinyin input) | Browser (offline), CLI (C++20) | A complete Chinese neural TTS in a single 89 KB model file. 2.82% character error rate on 100 test sentences, UTMOS 3.38. Hanzi-to-pinyin via the companion [zhima-tts](https://github.com/di404/zhima-tts) model. [Live demo](https://di404.github.io/lvdou-tts/). Code MIT; model weights non-commercial only (trained on DataBaker BZNSYP corpus). |
 
 ## Image generation
 
